@@ -1,0 +1,229 @@
+================================================================================
+SECURITY AUDIT REPORT
+================================================================================
+
+Total Projects Scanned: 14
+
+Projects with GitHub remotes: 12/14
+Projects with potential sensitive data: 8
+
+--------------------------------------------------------------------------------
+
+Project: blackrock-body
+Path: /Users/simontaylor/blackrock-body
+✗ NO GITHUB REMOTE FOUND
+Languages: JavaScript/TypeScript
+Frameworks: React
+Tools: Git, npm
+
+⚠️  SECURITY ISSUES FOUND:
+
+  API_KEYS (2 occurrences):
+    - /Users/simontaylor/blackrock-body/.env:1
+    - /Users/simontaylor/blackrock-body/src/services/gemini.ts:27
+
+--------------------------------------------------------------------------------
+
+Project: brainfood-app
+Path: /Users/simontaylor/brainfood-app
+✓ GitHub Remote: git@github.com:sytaylor/fintech-brainfood-bot.git
+Languages: Python
+Tools: Git, GitHub Actions
+
+⚠️  SECURITY ISSUES FOUND:
+
+  API_KEYS (12 occurrences):
+    - /Users/simontaylor/brainfood-app/SETUP_INSTRUCTIONS.md:71
+    - /Users/simontaylor/brainfood-app/SETUP_INSTRUCTIONS.md:73
+    - /Users/simontaylor/brainfood-app/QUICK_START.txt:21
+    - /Users/simontaylor/brainfood-app/QUICK_START.txt:23
+    - /Users/simontaylor/brainfood-app/README.md:55
+    ... and 7 more
+
+  EMAIL_ADDRESSES (1 occurrences):
+    - /Users/simontaylor/brainfood-app/SETUP_INSTRUCTIONS.md:25
+
+--------------------------------------------------------------------------------
+
+Project: brainfood-social-studio
+Path: /Users/simontaylor/vibe-coding-projects/brainfood-social-studio
+✓ GitHub Remote: https://github.com/sytaylor/brainfood-social-studio.git
+Languages: JavaScript/TypeScript
+Frameworks: Next.js, React
+Tools: Git, npm
+
+⚠️  SECURITY ISSUES FOUND:
+
+  API_KEYS (3 occurrences):
+    - /Users/simontaylor/vibe-coding-projects/brainfood-social-studio/.env.production:4
+    - /Users/simontaylor/vibe-coding-projects/brainfood-social-studio/.env.local:2
+    - /Users/simontaylor/vibe-coding-projects/brainfood-social-studio/README.md:127
+
+--------------------------------------------------------------------------------
+
+Project: cc-nano-banana
+Path: /Users/simontaylor/Downloads/cc-nano-banana
+✓ GitHub Remote: https://github.com/kkoppenhaver/cc-nano-banana.git
+
+✓ No obvious sensitive data patterns detected
+
+--------------------------------------------------------------------------------
+
+Project: ccskill-nanobanana
+Path: /Users/simontaylor/Downloads/ccskill-nanobanana
+✓ GitHub Remote: https://github.com/feedtailor/ccskill-nanobanana.git
+Languages: Python
+Tools: Git
+
+✓ No obvious sensitive data patterns detected
+
+--------------------------------------------------------------------------------
+
+Project: claude-plugins-official
+Path: /Users/simontaylor/.claude/plugins/marketplaces/claude-plugins-official
+✓ GitHub Remote: git@github.com:anthropics/claude-plugins-official.git
+Tools: Git, GitHub Actions
+
+⚠️  SECURITY ISSUES FOUND:
+
+  EMAIL_ADDRESSES (55 occurrences):
+    - /Users/simontaylor/.claude/plugins/marketplaces/claude-plugins-official/plugins/feature-dev/README.md:408
+    - /Users/simontaylor/.claude/plugins/marketplaces/claude-plugins-official/plugins/feature-dev/.claude-plugin/plugin.json:6
+    - /Users/simontaylor/.claude/plugins/marketplaces/claude-plugins-official/plugins/example-plugin/.claude-plugin/plugin.json:6
+    - /Users/simontaylor/.claude/plugins/marketplaces/claude-plugins-official/plugins/learning-output-style/.claude-plugin/plugin.json:6
+    - /Users/simontaylor/.claude/plugins/marketplaces/claude-plugins-official/plugins/code-review/README.md:242
+    ... and 50 more
+
+  PASSWORDS (2 occurrences):
+    - /Users/simontaylor/.claude/plugins/marketplaces/claude-plugins-official/plugins/plugin-dev/skills/mcp-integration/references/authentication.md:199
+    - /Users/simontaylor/.claude/plugins/marketplaces/claude-plugins-official/plugins/plugin-dev/skills/mcp-integration/references/authentication.md:212
+
+  DATABASE_URLS (3 occurrences):
+    - /Users/simontaylor/.claude/plugins/marketplaces/claude-plugins-official/plugins/plugin-dev/skills/mcp-integration/references/authentication.md:197
+    - /Users/simontaylor/.claude/plugins/marketplaces/claude-plugins-official/plugins/plugin-dev/skills/mcp-integration/references/authentication.md:210
+    - /Users/simontaylor/.claude/plugins/marketplaces/claude-plugins-official/plugins/plugin-dev/skills/mcp-integration/references/authentication.md:218
+
+--------------------------------------------------------------------------------
+
+Project: claude-skills
+Path: /Users/simontaylor/Downloads/claude-skills
+✓ GitHub Remote: https://github.com/mkdev-me/claude-skills.git
+Tools: Git
+
+✓ No obvious sensitive data patterns detected
+
+--------------------------------------------------------------------------------
+
+Project: clawdbot-skills
+Path: /Users/simontaylor/Downloads/clawdbot-skills
+✓ GitHub Remote: https://github.com/clawdbot/skills.git
+
+⚠️  SECURITY ISSUES FOUND:
+
+  EMAIL_ADDRESSES (94 occurrences):
+    - /Users/simontaylor/Downloads/clawdbot-skills/skills/koala73/whoopskill/SKILL.md:116
+    - /Users/simontaylor/Downloads/clawdbot-skills/skills/odrobnik/sudoku/lz-string.js:1
+    - /Users/simontaylor/Downloads/clawdbot-skills/skills/mukhtharcm/antigravity-quota/SKILL.md:59
+    - /Users/simontaylor/Downloads/clawdbot-skills/skills/mjrussell/anylist/SKILL.md:29
+    - /Users/simontaylor/Downloads/clawdbot-skills/skills/mjrussell/paprika/SKILL.md:29
+    ... and 89 more
+
+  PASSWORDS (6 occurrences):
+    - /Users/simontaylor/Downloads/clawdbot-skills/skills/mjrussell/anylist/SKILL.md:30
+    - /Users/simontaylor/Downloads/clawdbot-skills/skills/mjrussell/paprika/SKILL.md:30
+    - /Users/simontaylor/Downloads/clawdbot-skills/skills/steipete/1password/references/cli-examples.md:17
+    - /Users/simontaylor/Downloads/clawdbot-skills/skills/vacinc/simple-backup/SKILL.md:20
+    - /Users/simontaylor/Downloads/clawdbot-skills/skills/theglove44/reddit/README.md:43
+    ... and 1 more
+
+  API_KEYS (6 occurrences):
+    - /Users/simontaylor/Downloads/clawdbot-skills/skills/thesethrose/typefully/SKILL.md:21
+    - /Users/simontaylor/Downloads/clawdbot-skills/skills/dbhurley/pi-orchestration/SKILL.md:36
+    - /Users/simontaylor/Downloads/clawdbot-skills/skills/igorhvr/dexter/SKILL.md:57
+    - /Users/simontaylor/Downloads/clawdbot-skills/skills/jdrhyne/nudocs/SKILL.md:34
+    - /Users/simontaylor/Downloads/clawdbot-skills/skills/baanish/tessie/SKILL.md:16
+    ... and 1 more
+
+  TOKENS (1 occurrences):
+    - /Users/simontaylor/Downloads/clawdbot-skills/skills/andrewjiang/idea/scripts/notify-research-complete.sh:22
+
+--------------------------------------------------------------------------------
+
+Project: email-assistant
+Path: /Users/simontaylor/email-assistant
+✗ NO GITHUB REMOTE FOUND
+Languages: Python
+Tools: Git
+
+⚠️  SECURITY ISSUES FOUND:
+
+  EMAIL_ADDRESSES (7 occurrences):
+    - /Users/simontaylor/email-assistant/config.py:36
+    - /Users/simontaylor/email-assistant/config.py:37
+    - /Users/simontaylor/email-assistant/config.py:38
+    - /Users/simontaylor/email-assistant/gmail_client.py:91
+    - /Users/simontaylor/email-assistant/OAUTH_SETUP.md:63
+    ... and 2 more
+
+  PRIVATE_KEYS (1 occurrences):
+    - /Users/simontaylor/email-assistant/security_audit.py:28
+
+  API_KEYS (2 occurrences):
+    - /Users/simontaylor/email-assistant/QUICKSTART.md:45
+    - /Users/simontaylor/email-assistant/.env:1
+
+--------------------------------------------------------------------------------
+
+Project: my-first-vibe-project
+Path: /Users/simontaylor/my-first-vibe-project/my-first-vibe-project
+✓ GitHub Remote: git@github.com:sytaylor/my-first-vibe-project.git
+
+✓ No obvious sensitive data patterns detected
+
+--------------------------------------------------------------------------------
+
+Project: social-posts-plugin
+Path: /Users/simontaylor/social-posts-plugin
+✓ GitHub Remote: https://github.com/sytaylor/social-posts-plugin.git
+Tools: Git
+
+⚠️  SECURITY ISSUES FOUND:
+
+  EMAIL_ADDRESSES (1 occurrences):
+    - /Users/simontaylor/social-posts-plugin/profiles/simon/scripts/auto-research-linkedin.sh:186
+
+--------------------------------------------------------------------------------
+
+Project: stablecoin-dashboard
+Path: /Users/simontaylor/stablecoin-dashboard
+✓ GitHub Remote: git@github.com:sytaylor/stablecoin-dashboard.git
+Languages: JavaScript/TypeScript
+Frameworks: Next.js, React
+Tools: Git, npm
+
+⚠️  SECURITY ISSUES FOUND:
+
+  API_KEYS (1 occurrences):
+    - /Users/simontaylor/stablecoin-dashboard/.env.local:6
+
+  TOKENS (1 occurrences):
+    - /Users/simontaylor/stablecoin-dashboard/.env.local:2
+
+--------------------------------------------------------------------------------
+
+Project: tempo-passkey-wallet
+Path: /Users/simontaylor/tempo-passkey-wallet
+✓ GitHub Remote: git@github.com:sytaylor/tempo-passkey-wallet.git
+Languages: JavaScript/TypeScript
+Frameworks: React
+Tools: Git, npm
+
+✓ No obvious sensitive data patterns detected
+
+--------------------------------------------------------------------------------
+
+Project: vanillawebprojects
+Path: /Users/simontaylor/Vibe Coding Projects/vanillawebprojects
+✓ GitHub Remote: https://github.com/bradtraversy/vanillawebprojects
+
+✓ No obvious sensitive data patterns detected

@@ -1,0 +1,404 @@
+{
+  "profile": {
+    "name": "Simon Taylor",
+    "role": "Full-Stack Developer",
+    "focus_areas": [
+      "fintech",
+      "social_media_tools",
+      "ai_applications"
+    ],
+    "generated": "2026-01-17",
+    "version": "1.0.0"
+  },
+  "technology_preferences": {
+    "languages": {
+      "primary": [
+        "JavaScript",
+        "TypeScript",
+        "Python"
+      ],
+      "usage_stats": {
+        "JavaScript/TypeScript": {
+          "project_count": 4,
+          "file_count": 96919,
+          "preference_level": "primary"
+        },
+        "Python": {
+          "project_count": 3,
+          "file_count": 19656,
+          "preference_level": "primary"
+        }
+      }
+    },
+    "frameworks": {
+      "frontend": {
+        "primary": "React",
+        "usage": [
+          {
+            "name": "React",
+            "project_count": 4
+          },
+          {
+            "name": "Next.js",
+            "project_count": 2
+          }
+        ]
+      },
+      "backend": {
+        "primary": "Express",
+        "usage": []
+      }
+    },
+    "tools": {
+      "version_control": "Git",
+      "package_managers": [
+        "npm",
+        "pip",
+        "poetry"
+      ],
+      "ci_cd": "GitHub Actions",
+      "containerization": "Docker"
+    }
+  },
+  "projects": {
+    "total_count": 14,
+    "categories": {
+      "fintech": [
+        {
+          "name": "brainfood-app",
+          "path": "/Users/simontaylor/brainfood-app",
+          "description": "Fintech newsletter bot with AI capabilities",
+          "languages": [
+            "Python"
+          ],
+          "has_github": true,
+          "github_remote": "git@github.com:sytaylor/fintech-brainfood-bot.git",
+          "security_issues": true,
+          "priority": "high"
+        },
+        {
+          "name": "stablecoin-dashboard",
+          "path": "/Users/simontaylor/stablecoin-dashboard",
+          "description": "Dashboard for tracking stablecoins",
+          "languages": [
+            "JavaScript",
+            "TypeScript"
+          ],
+          "frameworks": [
+            "Next.js",
+            "React"
+          ],
+          "has_github": true,
+          "github_remote": "git@github.com:sytaylor/stablecoin-dashboard.git",
+          "security_issues": true,
+          "priority": "medium"
+        },
+        {
+          "name": "tempo-passkey-wallet",
+          "path": "/Users/simontaylor/tempo-passkey-wallet",
+          "description": "Wallet with passkey authentication",
+          "languages": [
+            "JavaScript",
+            "TypeScript"
+          ],
+          "frameworks": [
+            "React"
+          ],
+          "has_github": true,
+          "github_remote": "git@github.com:sytaylor/tempo-passkey-wallet.git",
+          "security_issues": false,
+          "priority": "medium"
+        },
+        {
+          "name": "blackrock-body",
+          "path": "/Users/simontaylor/blackrock-body",
+          "description": "Financial analysis tool",
+          "languages": [
+            "JavaScript",
+            "TypeScript"
+          ],
+          "frameworks": [
+            "React"
+          ],
+          "has_github": false,
+          "github_remote": null,
+          "security_issues": true,
+          "priority": "critical"
+        }
+      ],
+      "social_media": [
+        {
+          "name": "brainfood-social-studio",
+          "path": "/Users/simontaylor/vibe-coding-projects/brainfood-social-studio",
+          "languages": [
+            "JavaScript",
+            "TypeScript"
+          ],
+          "frameworks": [
+            "Next.js",
+            "React"
+          ],
+          "has_github": true,
+          "github_remote": "https://github.com/sytaylor/brainfood-social-studio.git",
+          "security_issues": true,
+          "priority": "medium"
+        },
+        {
+          "name": "social-posts-plugin",
+          "path": "/Users/simontaylor/social-posts-plugin",
+          "has_github": true,
+          "github_remote": "https://github.com/sytaylor/social-posts-plugin.git",
+          "security_issues": true,
+          "priority": "low"
+        }
+      ],
+      "ai_automation": [
+        {
+          "name": "email-assistant",
+          "path": "/Users/simontaylor/email-assistant",
+          "description": "AI-powered email management",
+          "languages": [
+            "Python"
+          ],
+          "has_github": false,
+          "github_remote": null,
+          "security_issues": true,
+          "priority": "critical"
+        }
+      ],
+      "development_tools": [
+        {
+          "name": "claude-plugins-official",
+          "path": "/Users/simontaylor/.claude/plugins/marketplaces/claude-plugins-official",
+          "has_github": true,
+          "github_remote": "git@github.com:anthropics/claude-plugins-official.git"
+        },
+        {
+          "name": "cc-nano-banana",
+          "path": "/Users/simontaylor/Downloads/cc-nano-banana",
+          "has_github": true
+        },
+        {
+          "name": "ccskill-nanobanana",
+          "path": "/Users/simontaylor/Downloads/ccskill-nanobanana",
+          "has_github": true
+        },
+        {
+          "name": "claude-skills",
+          "path": "/Users/simontaylor/Downloads/claude-skills",
+          "has_github": true
+        },
+        {
+          "name": "clawdbot-skills",
+          "path": "/Users/simontaylor/Downloads/clawdbot-skills",
+          "has_github": true
+        }
+      ]
+    }
+  },
+  "security": {
+    "summary": {
+      "total_projects": 14,
+      "projects_with_issues": 8,
+      "projects_without_github": 2,
+      "critical_projects": [
+        "blackrock-body",
+        "email-assistant"
+      ],
+      "note": "Detailed findings in private security reports"
+    },
+    "issues_by_type": {
+      "api_keys": 26,
+      "tokens": 2,
+      "email_addresses": 158,
+      "passwords": 8,
+      "database_urls": 3,
+      "private_keys": 1
+    },
+    "action_items": [
+      {
+        "priority": "critical",
+        "action": "Set up GitHub remotes",
+        "projects": [
+          "blackrock-body",
+          "email-assistant"
+        ]
+      },
+      {
+        "priority": "critical",
+        "action": "Remove .env files from git",
+        "projects": [
+          "blackrock-body",
+          "brainfood-social-studio",
+          "stablecoin-dashboard"
+        ]
+      },
+      {
+        "priority": "high",
+        "action": "Rotate exposed API keys",
+        "projects": [
+          "blackrock-body",
+          "brainfood-app",
+          "brainfood-social-studio",
+          "stablecoin-dashboard"
+        ]
+      },
+      {
+        "priority": "high",
+        "action": "Add .env.example files",
+        "projects": [
+          "all"
+        ]
+      },
+      {
+        "priority": "medium",
+        "action": "Install security scanning pre-commit hooks",
+        "projects": [
+          "all"
+        ]
+      }
+    ]
+  },
+  "code_patterns": {
+    "project_structure": {
+      "includes_readme": true,
+      "includes_gitignore": true,
+      "includes_setup_docs": true,
+      "uses_env_files": true
+    },
+    "react_patterns": {
+      "component_style": "functional",
+      "state_management": "unknown",
+      "routing": "unknown"
+    },
+    "python_patterns": {
+      "package_manager": "pip",
+      "framework_preference": "FastAPI",
+      "testing_framework": "unknown"
+    },
+    "documentation_style": {
+      "readme_detail_level": "comprehensive",
+      "setup_instructions": "step_by_step",
+      "includes_quickstart": true,
+      "includes_oauth_setup": true
+    }
+  },
+  "communication_preferences": {
+    "documentation_style": "detailed_and_comprehensive",
+    "instruction_format": "step_by_step",
+    "code_explanation": "educational",
+    "prefers_examples": true
+  },
+  "recommended_skills": [
+    {
+      "name": "security-scanner",
+      "priority": "critical",
+      "purpose": "Prevent sensitive data commits",
+      "commands": [
+        "/scan",
+        "/scan --fix",
+        "/scan --pre-commit"
+      ]
+    },
+    {
+      "name": "github-sync",
+      "priority": "high",
+      "purpose": "Ensure all projects backed up to GitHub",
+      "commands": [
+        "/sync",
+        "/sync --check-all",
+        "/sync --create-remote"
+      ]
+    },
+    {
+      "name": "env-manager",
+      "priority": "high",
+      "purpose": "Standardize environment variable management",
+      "commands": [
+        "/env --generate-example",
+        "/env --validate",
+        "/env --init"
+      ]
+    },
+    {
+      "name": "new-project",
+      "priority": "medium",
+      "purpose": "Bootstrap new projects with best practices",
+      "commands": [
+        "/create --template react-ts",
+        "/create --template nextjs"
+      ]
+    },
+    {
+      "name": "fintech-tools",
+      "priority": "medium",
+      "purpose": "Common fintech data utilities",
+      "commands": [
+        "/fintech --fetch-prices",
+        "/fintech --stablecoin-metrics"
+      ]
+    }
+  ],
+  "file_statistics": {
+    "most_common_extensions": {
+      ".js": 60978,
+      ".ts": 35941,
+      ".py": 19656,
+      ".json": 8032,
+      ".md": 3966
+    },
+    "total_files": 150000
+  },
+  "integration_guidelines": {
+    "new_project_setup": {
+      "frontend": "Use React + TypeScript",
+      "backend": "Use Python for AI/backend services",
+      "documentation": "Include README, SETUP_INSTRUCTIONS, and QUICKSTART",
+      "security": "Set up .env.example from day 1",
+      "version_control": "Initialize git and create GitHub remote immediately"
+    },
+    "security_checks": {
+      "before_commit": "Run security scanner",
+      "verify_github": "Check GitHub remote exists",
+      "env_files": "Ensure .env in .gitignore",
+      "periodic_audit": "Run security_audit.py weekly"
+    },
+    "code_style": {
+      "javascript": "Modern ES6+, functional patterns",
+      "react": "Functional components, hooks",
+      "python": "Type hints, modular services",
+      "architecture": "Modular service architecture, environment-based configuration"
+    }
+  },
+  "metadata": {
+    "last_audit": "2026-01-17",
+    "audit_tool": "security_audit.py",
+    "profile_location": "/Users/simontaylor/SIMON_PROFILE.md",
+    "machine_profile_location": "/Users/simontaylor/claude_profile.json",
+    "recommendations_location": "/Users/simontaylor/RECOMMENDED_SKILLS.md",
+    "audit_report_location": "/Users/simontaylor/security_audit_report.txt",
+    "patterns_report_location": "/Users/simontaylor/universal_patterns.txt",
+    "raw_data_location": "/Users/simontaylor/security_audit_data.json"
+  },
+  "usage_for_claude_instances": {
+    "how_to_use": "All Claude instances should read this profile before starting work on Simon's projects",
+    "quick_reference": {
+      "preferred_frontend": "React + TypeScript",
+      "preferred_backend": "Python",
+      "documentation_style": "Detailed step-by-step",
+      "security_priority": "High - always scan for secrets"
+    },
+    "before_starting_work": [
+      "Read this profile",
+      "Check project has GitHub remote",
+      "Verify .env not committed",
+      "Review security findings for this project"
+    ],
+    "common_tasks": {
+      "new_feature": "Use existing patterns, ensure tests, update docs",
+      "bug_fix": "Explain the root cause, provide detailed fix explanation",
+      "refactor": "Maintain existing patterns unless improving security/performance",
+      "documentation": "Step-by-step, include examples, explain OAuth setup clearly"
+    }
+  }
+}
